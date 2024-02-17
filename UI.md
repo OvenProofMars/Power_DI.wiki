@@ -43,7 +43,7 @@ The edit screen. Allows for creating or editing a report.
 18. Pivot table settings. Currently unused, but will have setting specific to the pivot table report.
 19. Exit Power DI. Press to close the UI.
 
-#### Formulas
+## Formulas
 Formulas are used for both the calculated fields and the data filter. Formulas use a simplified lua, and are run in a separate environment. For the calculated fields you have to compare to the labels of the values you entered. For the data filter you have to compare to the field names as shown in the dataset fields list.
 
 Available options:
