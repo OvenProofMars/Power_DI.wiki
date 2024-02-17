@@ -1,4 +1,5 @@
 # Introduction
+![Power DI](https://i.imgur.com/dMMECKK.png "Power DI")
 
 Power DI is a framework for collecting, transforming and displaying Darktide statistics.
 
