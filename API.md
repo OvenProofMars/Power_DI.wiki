@@ -18,7 +18,7 @@ To get access to the API simply call:
   - PDI.datasets.register_dataset
 * PDI.lookup_tables
   - PDI.lookup_tables.get_available_lookup_tables
-  - PDI.lookup_tables.register_lookup_table = function(lookup_table_template)
+  - PDI.lookup_tables.register_lookup_table
 * PDI.reports
   - PDI.reports.get_available_reports
   - PDI.reports.register_report = function 
